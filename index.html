@@ -108,14 +108,15 @@ display: inline-block;
 }
 .group summary::-webkit-details-marker { display: none; }
 .group summary::after {
-content: ' ↗';
+content: '↗';
 font-size: 0.75em;
 opacity: 0.5;
 display: inline-block;
+margin-left: 0.268em;
 transition: transform 0.15s ease;
 }
 .group[open] > summary::after {
-transform: rotate(135deg);
+transform: rotate(90deg);
 }
 .sublinks .group summary {
 font-size: 15px;
